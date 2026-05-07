@@ -52,7 +52,7 @@ Reinicia Claude Code para que los cambios tomen efecto.
 | [Que es un skill](docs/01-que-es-un-skill.md) | Concepto, estructura del archivo, frontmatter |
 | [Como funciona](docs/02-como-funciona.md) | Matching semantico, jerarquia de prioridad, ciclo de vida |
 | [Buenas practicas](docs/03-buenas-practicas.md) | Como escribir skills efectivos, errores comunes |
-| [Guion short](docs/guion-short.md) | Guion para video explicativo de 2:30 min |
+
 
 ## Leccion rapida
 
