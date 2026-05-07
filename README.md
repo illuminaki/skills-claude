@@ -1,3 +1,5 @@
+<img src="img/portada.png" alt="Portada Skills en Claude Code" width="100%" />
+
 # Skills en Claude Code
 
 Este repositorio es una guia practica para aprender a crear skills en Claude Code. Incluye documentacion teorica, ejemplos funcionales y buenas practicas.
